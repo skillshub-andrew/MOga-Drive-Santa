@@ -1,0 +1,16 @@
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  server: {
+    port: 5173,
+    host: '0.0.0.0',
+  },
+  build: {
+    target: 'es2020',
+    minify: 'terser',
+    cssMinify: 'lightningcss',
+  },
+  esbuild: {
+    minify: true,
+  },
+});
